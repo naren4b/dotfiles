@@ -2,7 +2,7 @@
 
 ## Ownership
 - `dotfiles`: EC2 launch/reconnect/expiry, SSM and minimal host runtime, base Containerfile and container runner
-- `learn-aws`, `learn-db`, and other projects: lab-specific dependencies and instructions
+- `learn/aws`, `learn/db`, and other projects in `naren4b/learn`: lab-specific dependencies and instructions
 - Secrets: separate interactive login, never embedded in image, user data, or repository
 
 ## EC2
@@ -38,4 +38,4 @@ EC2 uses Docker installed from the Amazon Linux 2023 repository. The user does n
 
 ## One-command Git setup
 
-Inside the EC2 SSM shell, run `export GITHUB_TOKEN=<TOKEN>` if authenticated GitHub access is needed, then `cd ~/dotfiles && make lab-local`. This command clones `learn-aws` into `~/projects/learn-aws` if absent, using an ephemeral Git askpass helper, deletes the helper, and starts the learning container with that workspace mounted. No token is passed into the container image or Docker environment. You may `unset GITHUB_TOKEN` after the command exits. If no token is set, a public unauthenticated clone is attempted. Existing repositories are left unchanged, without an automatic pull.
+Inside the EC2 SSM shell, run `export GITHUB_TOKEN=<TOKEN>` if authenticated GitHub access is needed, then `cd ~/dotfiles && make lab-local`. This command clones `learn` into `~/projects/learn` if absent, using an ephemeral Git askpass helper, deletes the helper, and starts the learning container with that workspace mounted. No token is passed into the container image or Docker environment. You may `unset GITHUB_TOKEN` after the command exits. If no token is set, a public unauthenticated clone is attempted. Existing repositories are left unchanged, without an automatic pull.
