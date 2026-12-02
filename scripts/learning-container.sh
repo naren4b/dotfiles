@@ -6,10 +6,10 @@ IMAGE=localhost/my-learning:local
 WORKSPACE="$HOME/projects"
 mkdir -p "$WORKSPACE"
 # Clone on the host before entering Docker so credentials never enter the image.
-REPOSITORY_URL="https://github.com/naren4b/learn-aws.git"
-REPOSITORY_DIR="$WORKSPACE/learn-aws"
+REPOSITORY_URL="https://github.com/naren4b/learn.git"
+REPOSITORY_DIR="$WORKSPACE/learn"
 if [[ ! -d "$REPOSITORY_DIR/.git" ]]; then
-  echo "[INFO] Cloning learn-aws into $REPOSITORY_DIR"
+  echo "[INFO] Cloning learn into $REPOSITORY_DIR"
   if [[ -n "${GITHUB_TOKEN:-}" ]]; then
     askpass="$(mktemp)"
     cleanup_git() { rm -f "$askpass"; }

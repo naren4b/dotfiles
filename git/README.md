@@ -57,7 +57,7 @@ Edit `~/.gitconfig` to include the right profile based on the repo path:
 Inside a personal repo:
 
 ```bash
-cd ~/code/personal/learn-tf
+cd ~/code/personal/learn
 git config user.name
 git config user.email
 ```
